@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management Application.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <section class="header">
+        <h2 class="header-title">Sigas Paudel</h2>
+        <p class="header-description">Bsc CSIT 3rd Semester Student &middot; Frontend Enthusiast &middot; Currently in learning Phase.</p>
+        <p class="header-stack">Tech Stack: <span class="stack">HTML</span> <span class="stack">CSS</span> <span class="stack">JavaScript</span> <span class="stack">React</span> <span class="stack">Tailwind CSS</span> <span class="stack">TypeScript</span> <span class="stack">Git and GitHub</span></p>
+        </section>
+    </header>
+    <hr>
+    <main>
+        <section class="mid">
+            <div class="container">
+                <div class="task-info">
+                    <h1 class="today">Today's Tasks</h1>
+                    <p class="today-info">Capture what needs your attention, edit inline anytime, and check items off to clear your sheet.</p>
+                    <p class="today-info">Saved locally in your browser.</p>
+                </div>
+                <div class="task-search">
+                    <input type="text" id="task-search" placeholder="Write a task...">
+                    <button class="task-add" id="add-btn"><span aria-hidden="true">+</span>Add Task</button> 
+                </div>  
+                    <ul class="task-list" id="task-list"></ul>
+                <div class="task-date">
+                    <div class="task-today">
+                        <span class="today-label">Today</span>
+                        <span class="today-value" id="today-date"></span>
+                    </div>
+                    <div class="task-open">
+                        <span class="open-label">Open Tasks</span>
+                        <span class="open-value" id="open-task">0</span>
+                    </div>
+                    <div class="task-complete">
+                        <span class="complete-label">Completed Today</span>
+                        <span class="complete-value" id="complete-task">0</span>
+                    </div>
+                </div>
+                <div class="motive-note">
+                    <label for="motive">Daily focus note</label>
+                    <textarea class="motive-text" id="motive" placeholder="Jot down a quick study goal or remainder for today..." rows="2" required></textarea>
+                </div>
+            </div>
+        </section>
+    </main>
+    <hr>
+    <footer>
+                <blockquote id="quote-text"></blockquote>
+                <p class="quote-author" id="quote-author"></p>
+                <p class="footer-note">Saved Locally &middot; Tasks clear each day.s</p>
+        </section>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

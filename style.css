@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #FFF9EA;
+    font-family: 'Gentium Book Plus', serif;
+}
+
+/*Header Section starts*/
+.header{
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+.header-title{
+    font-size: 20px;
+    font-weight: semi-bold;
+    line-height: 28px;
+    padding: 5px 0;
+}
+
+.header-description{
+    font-size: 14px;
+    font-weight: normal;
+    color: #4C444D;
+    line-height: 20px;
+}
+
+.header-stack{
+    font-size: 14px;
+    font-weight: normal;
+    color: #4C444D;
+    line-height: 20px;
+}
+
+.header-stack .stack{
+    display: inline-block;
+    border: 1px solid #C9AD62;
+    padding: 0.5px 10px;
+    font-weight: bold;
+    border-radius: 50px;
+    font-size: 13px;
+    background-color: #F0E1A8;
+    color: #333;
+}
+
+/*Header Section ends*/
+/*Main Section Starts(Info of the web app starts) */
+
+.container{
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+.today{
+    font-weight: 700;
+    font-family: 'Gentium Book Plus', serif;
+}
+
+.today-info{
+    font-size: 14px;
+    font-family: 'Gentium Book Plus', serif;
+    line-height: 17px;
+    color: #4C444D;
+}
+
+/*(Adjustment in the Search bar starts)*/
+.task-search{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+}
+
+.task-search input{
+    flex: 0.5;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 14px;
+    color: lightblack;
+    outline: none;
+    font-size: 16px;
+    background-color: white;
+    margin-top: 25px;
+}
+
+.task-search input:focus{
+    background-color: #79518b;
+}
+
+.task-add{
+    display: flex;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 14px;
+    background-color: #79518b;
+    color: white;
+    font-size: 15px;
+    font-weight: normal;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.task-add span{
+    font-size: large;
+    font-weight: bold;
+    color: white;
+    background-color: #79518B;
+    margin: auto;
+}
+
+/*The task list css */
+.task-list{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+}
